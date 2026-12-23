@@ -1,0 +1,68 @@
+name: A device or the map is shown wrong
+description: Meshwork names a device wrongly, or draws a connection that is not there or misses one.
+title: "Make and model: what is shown wrong"
+labels: ["device"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports from real equipment are the most useful ones. Please remove anything private
+        (names, serial numbers, public addresses) from what you paste.
+  - type: input
+    id: version
+    attributes:
+      label: Meshwork version
+      description: "On Windows: Help → About Meshwork. On a Mac: Meshwork → About Meshwork."
+      placeholder: "0.5.25"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS on Apple silicon
+        - macOS on Intel
+        - Other (say which below)
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: The device
+      description: Make, model and firmware.
+      placeholder: "Aruba 2930F, firmware WC.16.11"
+    validations:
+      required: true
+  - type: textarea
+    id: shown
+    attributes:
+      label: What Meshwork shows
+      description: The type, name or connection it gives. A screenshot with addresses blurred helps.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What it really is
+      description: For the map, which ports are connected to what.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Copy details
+      description: Open the device's drawer, press Copy details and paste the result here.
+      render: text
+  - type: dropdown
+    id: snmp
+    attributes:
+      label: Was the network read with SNMP?
+      options:
+        - "Yes"
+        - "No"
+        - Not sure
+    validations:
+      required: true

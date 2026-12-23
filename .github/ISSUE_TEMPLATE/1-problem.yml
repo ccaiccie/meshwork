@@ -1,0 +1,89 @@
+name: Something does not work
+description: An error message, a crash, or a tool that does not do what it says.
+title: "Short description of the problem"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time. We can only fix what we can reproduce, so the version,
+        the system and the steps matter more than anything else. Please remove anything private
+        (names, serial numbers, public addresses, SNMP communities) from what you paste.
+  - type: input
+    id: version
+    attributes:
+      label: Meshwork version
+      description: "On Windows: Help → About Meshwork. On a Mac: Meshwork → About Meshwork."
+      placeholder: "0.5.25"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS on Apple silicon
+        - macOS on Intel
+        - Other (say which below)
+    validations:
+      required: true
+  - type: dropdown
+    id: origin
+    attributes:
+      label: How this version got on the computer
+      options:
+        - Installer downloaded from the website
+        - The app updated itself
+        - Mac App Store
+        - Built from the source code
+        - An older installer put over a newer version
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, one step per line, from opening the app until the problem shows.
+      placeholder: |
+        1. Scan 192.168.1.0/24
+        2. Open the Map
+        3. Click "Read with SNMP" and choose a saved credential
+        4. …
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Copy any message word for word, or attach a screenshot of it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: before
+    attributes:
+      label: Did it work in an earlier version?
+      description: If so, the last version where it worked.
+      placeholder: "Yes, in 0.5.24"
+  - type: textarea
+    id: equipment
+    attributes:
+      label: Equipment involved
+      description: Make, model and firmware of the devices the problem shows with, if any.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before sending
+      options:
+        - label: I tried with the latest version from the website.
+          required: true
+        - label: I removed private data from the text and the screenshots.
+          required: true

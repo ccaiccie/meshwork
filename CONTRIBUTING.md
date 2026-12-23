@@ -3,9 +3,16 @@
 Thank you for helping. Meshwork is a tool for on-site network work, so the most valuable
 contributions come from real equipment.
 
+## Reporting a problem
+
+Open an issue with the form that fits: something that does not work, a device or map shown
+wrong, or an idea. A problem report needs the version of Meshwork (Help → About Meshwork on
+Windows, Meshwork → About Meshwork on a Mac), the operating system, the steps that lead to the
+problem and any message word for word. Please try the latest version first.
+
 ## Reporting a device or switch Meshwork gets wrong
 
-Open an issue and include:
+The form asks for:
 
 - what Meshwork showed and what the device actually is (make, model, firmware);
 - the output of **Copy details** from the device's drawer (remove anything private first:

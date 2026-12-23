@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/influxnetwork/meshwork/security/advisories/new
+    about: Please report a vulnerability privately, not in a public issue.
+  - name: Latest version
+    url: https://meshwork.influxnetwork.com/#download
+    about: Download the current version for macOS and Windows before reporting a problem.

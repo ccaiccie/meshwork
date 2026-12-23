@@ -1,0 +1,23 @@
+name: An idea
+description: Something Meshwork could do for on-site network work.
+title: "Short description of the idea"
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you were trying to do
+      description: The job on site that this would help with.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How you do it today
+      description: With Meshwork or with anything else.
